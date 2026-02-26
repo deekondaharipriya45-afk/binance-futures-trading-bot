@@ -111,18 +111,18 @@ Error messages
 
 ⚠️ Important Notes
 
-Uses Binance Futures Testnet (Demo) environment
+1. Uses Binance Futures Testnet (Demo) environment
 
-Minimum notional value must be ≥ $100 (Binance Futures rule)
+2. Minimum notional value must be ≥ $100 (Binance Futures rule)
 
-.env file is excluded from Git for security
+3. .env file is excluded from Git for security
 
-API keys are not hardcoded
+4. API keys are not hardcoded
 
 🧠 Assumptions
 
-User has valid Binance Futures Testnet API credentials
+1. User has valid Binance Futures Testnet API credentials
 
-User has sufficient demo margin balance
+2. User has sufficient demo margin balance
 
-User runs the application in a Python 3.x environment
+3. User runs the application in a Python 3.x environment
